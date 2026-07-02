@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 120" width="100%" height="100%" fill="none">
+  <defs>
+    <!-- Premium Metallic Gold Gradients -->
+    <linearGradient id="gold-primary" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF5C3" />
+      <stop offset="30%" stop-color="#F4D34C" />
+      <stop offset="70%" stop-color="#D49811" />
+      <stop offset="100%" stop-color="#91530C" />
+    </linearGradient>
+    <linearGradient id="gold-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="50%" stop-color="#FFF5C3" />
+      <stop offset="100%" stop-color="#EEB81E" />
+    </linearGradient>
+    <!-- Soft Glow Filter -->
+    <filter id="gold-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <stop offset="0%" stop-color="#D49811" stop-opacity="0.6" />
+      <feGaussianBlur stdDeviation="5" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Logo Mark (Interlocking P and X Geometry) -->
+  <g transform="translate(10, 10)">
+    <!-- Outer Hexagonal/Diamond Premium Frame -->
+    <path d="M 50 0 L 95 26 L 95 74 L 50 100 L 5 74 L 5 26 Z" stroke="url(#gold-primary)" stroke-width="2" stroke-opacity="0.4" fill="rgba(0,0,0,0.6)" />
+    
+    <!-- Outer Frame Subtle Glow Dots -->
+    <circle cx="50" cy="0" r="2.5" fill="url(#gold-primary)" />
+    <circle cx="50" cy="100" r="2.5" fill="url(#gold-primary)" />
+    
+    <!-- Stylized Letter 'P' and 'X' Ribbon Geometry -->
+    <!-- The Loop of the 'P' -->
+    <path d="M 38 25 C 52 25, 62 32, 62 44 C 62 56, 52 63, 38 63 L 38 25 Z" fill="url(#gold-primary)" />
+    <!-- The Stem of the 'P' & Left Wing of 'X' -->
+    <path d="M 28 20 L 38 20 L 38 80 L 28 80 Z" fill="url(#gold-primary)" />
+    <!-- The Interlocking 'X' Slant Right-to-Left -->
+    <path d="M 68 25 L 78 30 L 48 75 L 38 70 Z" fill="url(#gold-primary)" opacity="0.85" />
+    <!-- The Interlocking 'X' Slant Left-to-Right crossing -->
+    <path d="M 44 42 L 72 70 L 64 78 L 36 50 Z" fill="url(#gold-primary)" />
+    
+    <!-- Sparkle Accent inside Logo Mark -->
+    <path d="M 50 12 L 52 17 L 57 19 L 52 21 L 50 26 L 48 21 L 43 19 L 48 17 Z" fill="#FFFFFF" />
+  </g>
+
+  <!-- Logo Typography -->
+  <g transform="translate(130, 0)">
+    <!-- Main Wordmark: PRAVIX -->
+    <text x="0" y="70" font-family="'Outfit', 'Inter', sans-serif" font-size="64" font-weight="900" letter-spacing="12" fill="url(#gold-light)">PRAVIX</text>
+    
+    <!-- Subtitle Wordmark: CREATIVE AGENCY -->
+    <text x="5" y="98" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="600" letter-spacing="9" fill="#9CA3AF" opacity="0.8">CREATIVE DIGITAL AGENCY</text>
+  </g>
+</svg>

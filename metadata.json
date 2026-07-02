@@ -1,0 +1,8 @@
+{
+  "name": "PraviX",
+  "description": "PraviX Creative Digital Agency by Darshan Praveen Kumar. Features premium brand strategy, cinematic video auditing, and an advanced AI Innovation Hub with multimodal image/video analysis and high-thinking reasoning capabilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

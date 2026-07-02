@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-gold-50: #fefbf0;
+  --color-gold-100: #fdf5c3;
+  --color-gold-200: #f9e787;
+  --color-gold-300: #f4d34c;
+  --color-gold-400: #eeb81e;
+  --color-gold-500: #d49811;
+  --color-gold-600: #b5740b;
+  --color-gold-700: #91530c;
+  --color-gold-800: #77430f;
+  --color-gold-900: #633711;
+  --color-gold-950: #3a1c06;
+}
+
+/* Base custom styles to reinforce Black & Gold glassmorphism */
+@layer base {
+  body {
+    background-color: #050505;
+    color: #f3f4f6;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+}
+
+/* Custom glowing effects & custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #090909;
+}
+::-webkit-scrollbar-thumb {
+  background: #222;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #d49811;
+}
+
+/* Metallic gold text gradients */
+.text-gold-gradient {
+  background: linear-gradient(135deg, #fdf5c3 0%, #d49811 50%, #91530c 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gold-light-gradient {
+  background: linear-gradient(135deg, #ffffff 0%, #fdf5c3 60%, #eeb81e 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Premium glassmorphism utility classes */
+.glass-panel {
+  background: rgba(10, 10, 10, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(212, 152, 17, 0.15);
+}
+
+.glass-panel-hover {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.glass-panel-hover:hover {
+  background: rgba(15, 15, 15, 0.85);
+  border-color: rgba(212, 152, 17, 0.4);
+  box-shadow: 0 0 25px rgba(212, 152, 17, 0.1);
+}
+
+.gold-glow {
+  box-shadow: 0 0 40px rgba(212, 152, 17, 0.15);
+}
+
+.gold-border-glow {
+  box-shadow: 0 0 20px rgba(212, 152, 17, 0.15) inset;
+}
